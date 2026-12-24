@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Garmin Fenix 7 Studio — Teide 0-4-0 &amp; Calma</title>
+  <title>Garmin Fenix 7 Studio — Teide 0-4-0 & Calma</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <script>
@@ -25,24 +25,21 @@
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 md:p-6 m-0 space-y-6">
 
-  <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+  <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
     <div class="space-y-1">
-      <div class="flex flex-wrap items-center gap-2">
+      <div class="flex items-center gap-2">
         <span class="px-2 py-0.5 text-xs font-semibold rounded-md bg-[var(--primary)] text-[var(--primary-foreground)]">
           GARMIN FENIX 7 STUDIO
         </span>
         <span class="text-xs text-[var(--muted-foreground)] font-mono">
-          Actualizado: 2026-12-24 · Resumen Matutino
-        </span>
-        <span class="px-2 py-0.5 text-xs font-mono rounded-md bg-[var(--background)] border border-[var(--card-border)] text-[var(--warning)]">
-          Faltan 73 días · Teide 7 Mar
+          Actualizado: 2026-12-24 · Informe Matutino Automático
         </span>
       </div>
       <h1 class="text-lg md:text-xl font-bold tracking-tight">
-        Panel Diario: Reto Teide 0-4-0 &amp; Calma / Sistema Nervioso
+        Panel Diario: Reto Teide 0-4-0 (7 Mar) &amp; Calma / Sistema Nervioso
       </h1>
       <p class="text-xs text-[var(--muted-foreground)]">
-        Cierre completo de ayer (2026-12-23) + Recuperación matutina de hoy (2026-12-24) + Histórico 14 días
+        Cierre completo de ayer (2026-12-23) + Recuperación nocturna de hoy (2026-12-24)
       </p>
     </div>
 
@@ -66,14 +63,14 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
       <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
         <span>Body Battery (Hoy)</span>
-        <span class="font-mono text-[var(--success)] font-semibold">+33 recarga</span>
+        <span class="font-mono text-[var(--success)] font-semibold">+33 noche</span>
       </div>
       <div class="flex items-baseline gap-2">
-        <span class="text-2xl font-bold font-mono tabular-nums">37</span>
-        <span class="text-xs text-[var(--muted-foreground)]">/ 100 (Máx: 38)</span>
+        <span class="text-2xl font-bold font-mono tabular-nums">39</span>
+        <span class="text-xs text-[var(--muted-foreground)]">/ 100 (Actual: 33)</span>
       </div>
       <div class="w-full h-1.5 bg-[var(--background)] rounded-full overflow-hidden">
-        <div class="h-full bg-[var(--success)] rounded-full" style="width: 37%"></div>
+        <div class="h-full bg-[var(--success)] rounded-full" style="width: 39%"></div>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
         Ayer: máx 85 → mín 5
@@ -82,12 +79,12 @@
 
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
       <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
-        <span>Sueño / Descanso</span>
+        <span>Sueño de Anoche</span>
         <span class="font-mono text-[var(--success)] font-semibold">Score: 53</span>
       </div>
       <div class="flex items-baseline gap-2">
         <span class="text-2xl font-bold font-mono tabular-nums">6h 35m</span>
-        <span class="text-xs text-[var(--muted-foreground)]">Ayer: 7h 10m</span>
+        <span class="text-xs text-[var(--muted-foreground)]">vs 7h 10m ant.</span>
       </div>
       <div class="flex gap-1 text-xs text-[var(--muted-foreground)] font-mono">
         <span>Prof: 55 min</span> · <span>REM: 15 min</span>
@@ -107,24 +104,24 @@
         <span class="text-xs text-[var(--muted-foreground)]">58 ppm RHR</span>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
-        VFC 25/11: 74 ms · Media 7d: 67 ms
+        Ayer: 74 ms · Media 7d: 67 ms
       </p>
-      <p class="text-xs text-[var(--warning)]">
-        RHR hoy: 58 ppm (+4 vs ayer)
+      <p class="text-xs text-[var(--success)]">
+        Variación RHR: +4 ppm
       </p>
     </div>
 
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
       <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
-        <span>Meditación &amp; Estrés</span>
-        <span class="font-mono text-[var(--warning)] font-semibold">Ayer: 38/100</span>
+        <span>Meditación &amp; Estrés (Ayer)</span>
+        <span class="font-mono text-[var(--warning)] font-semibold">Estrés: 38</span>
       </div>
       <div class="flex items-baseline gap-2">
         <span class="text-2xl font-bold font-mono tabular-nums">15 min</span>
-        <span class="text-xs text-[var(--muted-foreground)]">ayer (9d / 14d)</span>
+        <span class="text-xs text-[var(--muted-foreground)]">9d / 14d</span>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
-        Última: 90 → 87 (Δ -3) · Hoy: 35
+        Última: 90 → 87 (Δ -3)
       </p>
       <p class="text-xs text-[var(--success)]">
         Meta: 5–7 días/semana (10–15m)
@@ -143,8 +140,8 @@
       <p class="text-xs text-[var(--muted-foreground)]">
         Ayer: 3033 kcal (1129 act)
       </p>
-      <p class="text-xs text-[var(--success)]">
-        Desnivel 14d: +1090 m (1 salidas)
+      <p class="text-xs text-[var(--warning)]">
+        Desnivel 14d: +1090 m
       </p>
     </div>
   </section>
@@ -155,14 +152,14 @@
       <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
         <div>
           <h2 class="text-base font-bold">
-            🧠 Interpretación Matutina del Coach IA (Balance de Ayer + Recuperación de Hoy)
+            🧠 Interpretación Matutina del Coach IA (Balance de Ayer + Sueño de Hoy)
           </h2>
           <p class="text-xs text-[var(--muted-foreground)]">
-            Evaluación cruzada de tus actividades del 2026-12-23 y cómo las ha asimilado tu cuerpo hoy (2026-12-24)
+            Evaluación cruzada de tus actividades del 2026-12-23 y cómo las ha asimilado tu cuerpo esta noche (2026-12-24)
           </p>
         </div>
         <span class="px-2.5 py-1 text-xs font-semibold rounded-full bg-[var(--background)] border border-[var(--card-border)]">
-          Estado Hoy: 🟡 Recuperación Activa, Zona 1–2 y Calma
+          Estado Hoy: 🟡 Priorizar Recuperación Activa y Meditación
         </span>
       </div>
 
@@ -183,13 +180,13 @@
         <div class="bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-3.5 space-y-2">
           <div class="font-semibold text-sm flex items-center justify-between">
             <span>2. Respuesta Nocturna (2026-12-24)</span>
-            <span class="font-mono text-xs text-[var(--success)]">BB 37/100</span>
+            <span class="font-mono text-xs text-[var(--success)]">Score 53</span>
           </div>
           <p class="text-[var(--muted-foreground)]">
-            Has dormido <strong>6h 35m</strong> (Score: <strong>53/100</strong>), con <strong>55 min</strong> de sueño profundo y <strong>15 min</strong> REM.
+            Has dormido <strong>6h 35m</strong> (Puntuación: <strong>53/100</strong>), con <strong>55 min</strong> de sueño profundo y <strong>15 min</strong> de sueño REM.
           </p>
           <p class="text-[var(--muted-foreground)]">
-            Tu <strong>FC en reposo hoy marca 58 ppm</strong> (ayer 54 ppm) y tu <strong>VFC</strong> se sitúa en <strong>59 ms</strong> (media semanal: 67 ms · <strong>BALANCED</strong>).
+            Tu <strong>VFC (HRV)</strong> nocturna ha marcado <strong>59 ms</strong> (media semanal: 67 ms) y tu frecuencia cardíaca en reposo está en <strong>58 ppm</strong>, recargando tu Body Battery en <strong>+33 puntos</strong> hasta <strong>39</strong>.
           </p>
         </div>
 
@@ -200,10 +197,10 @@
           </div>
           <ul class="space-y-1.5 text-[var(--muted-foreground)] list-disc pl-4">
             <li>
-              <strong>Objetivo Teide (7 Mar):</strong> Tras la subida intensa de ayer (+284 m a 153 ppm) y con RHR en 58 ppm, prioriza hoy caminata suave en Zona 1–2 o movilidad sin picos anaeróbicos.
+              <strong>Objetivo Teide (7 Mar):</strong> Prioriza hoy caminata suave en Zona 1–2 o movilidad sin forzar picos anaeróbicos para proteger el sistema nervioso.
             </li>
             <li>
-              <strong>Objetivo Calma:</strong> Reserva <strong>10–15 minutos entre las 20:00 y las 22:00</strong> tras una pequeña descarga física para repetir la bajada de estrés de anoche (Δ -43).
+              <strong>Objetivo Calma:</strong> Reserva <strong>10–15 minutos entre las 20:00 y las 21:30</strong> (idealmente tras soltar tensión física) para tu sesión diaria de meditación.
             </li>
           </ul>
         </div>
@@ -215,9 +212,9 @@
         <div class="flex items-center justify-between">
           <div>
             <h3 class="text-sm font-bold">Distribución del Estrés y Descanso (Ayer 2026-12-23)</h3>
-            <p class="text-xs text-[var(--muted-foreground)]">960 min monitorizados en zonas fisiológicas del Fenix 7</p>
+            <p class="text-xs text-[var(--muted-foreground)]">Tiempo en cada zona fisiológica del Fenix 7</p>
           </div>
-          <span class="text-xs font-mono font-semibold text-[var(--warning)]">Media: 38 / 100</span>
+          <span class="text-xs font-mono font-semibold">Media: 38 / 100</span>
         </div>
 
         <div class="space-y-2.5 pt-1 text-xs">
@@ -264,7 +261,7 @@
         <div class="flex items-center justify-between">
           <div>
             <h3 class="text-sm font-bold">Comparativa de Sueño y Recuperación Autonómica</h3>
-            <p class="text-xs text-[var(--muted-foreground)]">Noche anterior (2026-12-23) vs Hoy (2026-12-24)</p>
+            <p class="text-xs text-[var(--muted-foreground)]">Noche anterior (2026-12-23) vs Anoche (2026-12-24)</p>
           </div>
         </div>
 
@@ -272,30 +269,30 @@
           <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-2">
             <div class="flex items-center justify-between font-semibold text-[var(--muted-foreground)]">
               <span>Noche 2026-12-23</span>
-              <span class="font-mono text-[var(--success)]">Score 85</span>
+              <span class="font-mono">Score 85</span>
             </div>
             <div class="space-y-1 font-mono text-xs">
               <div class="flex justify-between"><span>Tiempo total:</span><strong>7h 10m</strong></div>
               <div class="flex justify-between"><span>Sueño Profundo:</span><span>71 min</span></div>
-              <div class="flex justify-between"><span>Sueño Ligero:</span><span>291 min</span></div>
               <div class="flex justify-between"><span>Sueño REM:</span><span>68 min</span></div>
-              <div class="flex justify-between"><span>VFC Nocturna:</span><span class="text-[var(--success)]">74 ms</span></div>
-              <div class="flex justify-between"><span>FC Reposo / BB:</span><span>54 ppm / +64</span></div>
+              <div class="flex justify-between"><span>Despierto:</span><span>12 min</span></div>
+              <div class="flex justify-between"><span>VFC Nocturna:</span><span>74 ms</span></div>
+              <div class="flex justify-between"><span>Recarga Battery:</span><span>+64 pts</span></div>
             </div>
           </div>
 
           <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-2">
             <div class="flex items-center justify-between font-semibold">
-              <span>Hoy (2026-12-24)</span>
+              <span>Anoche (2026-12-24)</span>
               <span class="text-[var(--success)] font-mono">Score 53</span>
             </div>
             <div class="space-y-1 font-mono text-xs">
-              <div class="flex justify-between"><span>Sueño / Calma:</span><strong class="text-[var(--success)]">6h 35m</strong></div>
-              <div class="flex justify-between"><span>Body Battery:</span><strong class="text-[var(--success)]">37 (Máx 38)</strong></div>
-              <div class="flex justify-between"><span>Recarga BB:</span><span class="text-[var(--success)]">+33 pts</span></div>
-              <div class="flex justify-between"><span>FC Reposo:</span><span class="text-[var(--warning)]">58 ppm</span></div>
-              <div class="flex justify-between"><span>Estrés Mañana:</span><span class="text-[var(--success)]">35 / 100</span></div>
-              <div class="flex justify-between"><span>VFC (Media 7d):</span><span>59 ms</span></div>
+              <div class="flex justify-between"><span>Tiempo total:</span><strong class="text-[var(--success)]">6h 35m</strong></div>
+              <div class="flex justify-between"><span>Sueño Profundo:</span><span>55 min</span></div>
+              <div class="flex justify-between"><span>Sueño REM:</span><span>15 min</span></div>
+              <div class="flex justify-between"><span>Despierto:</span><span>21 min</span></div>
+              <div class="flex justify-between"><span>VFC Nocturna:</span><span class="text-[var(--success)]">59 ms</span></div>
+              <div class="flex justify-between"><span>Recarga Battery:</span><span class="text-[var(--success)]">+33 pts</span></div>
             </div>
           </div>
         </div>
@@ -310,30 +307,22 @@
         <div>
           <h2 class="text-base font-bold">🏔️ Hoja de Ruta Teide 0-4-0 (Nivel del Mar → Refugio · 7 de Marzo)</h2>
           <p class="text-xs text-[var(--muted-foreground)]">
-            Salida 02:00 AM · Meta: +3,260 m a +3,700 m de desnivel positivo (~25–28 km) · Faltan 73 días (Fase 1 de 3)
+            Salida 02:00 AM · Meta: +3.300 m a +3.700 m de desnivel positivo · Faltan 73 días
           </p>
-        </div>
-        <div class="flex items-center gap-1.5 bg-[var(--background)] p-1 rounded-lg border border-[var(--card-border)] text-xs">
-          <button onclick="setTeideMode('load')" id="teide-btn-load" class="px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">
-            Duración &amp; Load
-          </button>
-          <button onclick="setTeideMode('elev')" id="teide-btn-elev" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">
-            Desnivel (+)
-          </button>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
         <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-2">
           <div class="flex justify-between font-semibold">
-            <span>Desnivel Acumulado (14 días)</span>
-            <span class="font-mono text-[var(--success)]">+1090 m</span>
+            <span>Desnivel Acumulado (Últimos 14 días)</span>
+            <span class="font-mono">+1090 m</span>
           </div>
           <div class="w-full h-2.5 bg-[var(--card)] rounded-full overflow-hidden">
-            <div class="h-full bg-[var(--success)] rounded-full" style="width: 91%"></div>
+            <div class="h-full bg-[var(--warning)] rounded-full" style="width: 91%"></div>
           </div>
           <p class="text-[var(--muted-foreground)]">
-            <strong>1 salidas</strong> de senderismo/trail en 14 días. Meta Fase 1 (Nov–Dic): +500–900 m semanales en Zona 1–2.
+            Salidas de montaña/senderismo en 14 días: <strong>1 sesiones</strong>. Meta Fase 1 (Nov–Dic): 500–900 m semanales en Zona 2.
           </p>
         </div>
 
@@ -346,46 +335,31 @@
             <div class="h-full bg-[var(--success)] rounded-full" style="width: 33%"></div>
           </div>
           <p class="text-[var(--muted-foreground)]">
-            Blindaje muscular y articular (piernas, core, gemelos y excéntrico) para la subida y bajada con mochila.
+            Blindaje muscular y articular para soportar horas de subida y bajada con mochila.
           </p>
         </div>
 
         <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-2">
           <div class="flex justify-between font-semibold">
-            <span>Volumen Deportivo Total (14 días)</span>
-            <span class="font-mono text-[var(--primary)]">4h 57m</span>
+            <span>Tiempo Deportivo Total (14 días)</span>
+            <span class="font-mono">4h 57m</span>
           </div>
           <div class="w-full h-2.5 bg-[var(--card)] rounded-full overflow-hidden">
-            <div class="h-full bg-[var(--primary)] rounded-full" style="width: 82%"></div>
+            <div class="h-full bg-[var(--primary)] rounded-full" style="width: 80%"></div>
           </div>
           <p class="text-[var(--muted-foreground)]">
-            <strong>4 entrenamientos</strong> registrados y <strong>37.92 km</strong> acumulados.
+            4 entrenamientos registrados y 37.92 km acumulados.
           </p>
         </div>
       </div>
 
       <div class="pt-2 space-y-2">
         <div class="flex items-center justify-between text-xs">
-          <span id="teideChartTitle" class="font-semibold">Duración (min) y Training Load por Sesión Deportiva (Últimos 14 días)</span>
-          <span id="teideChartLegend" class="text-[var(--muted-foreground)]">Azul: Duración (min) · Verde: Training Load</span>
+          <span class="font-semibold">Duración (min) y Training Load por Sesión Deportiva (Últimos 14 días)</span>
+          <span class="text-[var(--muted-foreground)]">Azul: Duración (min) · Verde: Training Load</span>
         </div>
         <div class="w-full bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-3">
-          <canvas id="teideChart" height="210" class="w-full"></canvas>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs pt-1">
-        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--primary)] space-y-1">
-          <div class="font-bold text-[var(--primary)]">Fase 1 (Nov–Dic · Actual)</div>
-          <p class="text-[var(--muted-foreground)]">1–2 salidas/sem (+500–900 m/sem) en Zona 1–2 (100–135 ppm) + 2–3 fuerza + 1–2 escalada.</p>
-        </div>
-        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1">
-          <div class="font-bold">Fase 2 (Enero)</div>
-          <p class="text-[var(--muted-foreground)]">+1.000–1.600 m/sem, tiradas largas de 3–5 h e introducción de salida nocturna con frontal.</p>
-        </div>
-        <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1">
-          <div class="font-bold">Fase 3 (Febrero → 7 Mar)</div>
-          <p class="text-[var(--muted-foreground)]">Alta montaña (+1.800–2.500 m, ej. Sierra Nevada), test de nutrición/material y 10 días de tapering.</p>
+          <canvas id="teideChart" height="190" class="w-full"></canvas>
         </div>
       </div>
     </div>
@@ -398,38 +372,70 @@
         <div>
           <h2 class="text-base font-bold">🧘‍♂️ Laboratorio de Meditación, Calma y Regulación Emocional</h2>
           <p class="text-xs text-[var(--muted-foreground)]">
-            10 sesiones (140 min) en 9 de los últimos 14 días · Meta: 5–7 días/semana
+            10 sesiones (140 min) en los últimos 14 días
           </p>
         </div>
-        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--background)] p-1 rounded-lg border border-[var(--card-border)] text-xs">
-          <button onclick="filterMeditations('all')" id="med-btn-all" class="px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">
-            Todas
-          </button>
-          <button onclick="filterMeditations('effective')" id="med-btn-effective" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">
-            Δ ≤ 0 (Efectivas)
-          </button>
-          <button onclick="filterMeditations('evening')" id="med-btn-evening" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">
-            Tarde/Noche
-          </button>
-        </div>
       </div>
 
-      <div class="pt-1 space-y-2">
-        <div class="flex items-center justify-between text-xs">
-          <span class="font-semibold">Evolución Estrés Inicial vs Estrés Final en Meditación (Últimos 14 días)</span>
-          <span class="text-[var(--muted-foreground)]">Ámbar: Estrés inicio · Verde: Estrés fin (Δ ≤ 0)</span>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+        
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border-2 border-[var(--success)] space-y-1.5">
+          <div class="flex justify-between items-center font-semibold">
+            <span>2026-12-23 16:02</span>
+            <span class="font-mono text-[var(--success)]">Δ -3 (Estable/Baja)</span>
+          </div>
+          <div class="font-mono text-xs text-[var(--muted-foreground)]">
+            15 min · 93 ppm · 17.4 rpm
+          </div>
+          <div class="text-xs">
+            Estrés: <strong>90 → 87</strong> (Media 86)
+          </div>
         </div>
-        <div class="w-full bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-3">
-          <canvas id="calmChart" height="190" class="w-full"></canvas>
+
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border-2 border-[var(--success)] space-y-1.5">
+          <div class="flex justify-between items-center font-semibold">
+            <span>2026-12-22 20:59</span>
+            <span class="font-mono text-[var(--success)]">Δ -2 (Estable/Baja)</span>
+          </div>
+          <div class="font-mono text-xs text-[var(--muted-foreground)]">
+            15 min · 92 ppm · 18.2 rpm
+          </div>
+          <div class="text-xs">
+            Estrés: <strong>92 → 90</strong> (Media 86)
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1.5">
+          <div class="flex justify-between items-center font-semibold">
+            <span>2026-12-20 21:14</span>
+            <span class="font-mono text-[var(--warning)]">Δ +1 estrés</span>
+          </div>
+          <div class="font-mono text-xs text-[var(--muted-foreground)]">
+            15 min · 77 ppm · 12.5 rpm
+          </div>
+          <div class="text-xs">
+            Estrés: <strong>39 → 40</strong> (Media 55)
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1.5">
+          <div class="flex justify-between items-center font-semibold">
+            <span>2026-12-18 21:39</span>
+            <span class="font-mono text-[var(--warning)]">Δ +9 estrés</span>
+          </div>
+          <div class="font-mono text-xs text-[var(--muted-foreground)]">
+            15 min · 67 ppm · 16.9 rpm
+          </div>
+          <div class="text-xs">
+            Estrés: <strong>21 → 30</strong> (Media 28)
+          </div>
         </div>
       </div>
-
-      <div id="medCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs"></div>
 
       <div class="p-4 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-xs space-y-1.5">
-        <div class="font-bold text-sm">💡 Protocolo Validado por tu Fenix 7</div>
+        <div class="font-bold text-sm">💡 Protocolo Personalizado de Meditación (Fenix 7)</div>
         <p class="text-[var(--muted-foreground)]">
-          Tus datos demuestran que <strong>meditar al final de la tarde o tras descarga física (20:00–23:00)</strong> genera caídas reales de estrés (como el <strong>25/11: 89 → 46, Δ -43</strong> y el <strong>24/11: 53 → 16, Δ -37</strong>). Consolida el hábito nocturno de 10–15 min antes de dormir.
+          Mover el cuerpo 10 minutos (fuerza suave, movilidad o caminata) por la tarde-noche (20:00–21:30) y acto seguido realizar 10–15 minutos de meditación evita la rumiación mental, estabiliza el estrés (Δ ≤ 0) y maximiza el sueño profundo y REM.
         </p>
       </div>
     </div>
@@ -437,17 +443,11 @@
 
   <!-- TAB 4: HISTORICO 14 DIAS -->
   <div id="panel-log" class="hidden space-y-6">
-    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-4">
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-3 border-b border-[var(--card-border)]">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-3">
+      <div class="flex items-center justify-between pb-2 border-b border-[var(--card-border)]">
         <div>
           <h2 class="text-base font-bold">📋 Registro Completo de Actividades (Últimos 14 Días)</h2>
           <p class="text-xs text-[var(--muted-foreground)]">4 sesiones deportivas + 10 sesiones de meditación</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-1.5 bg-[var(--background)] p-1 rounded-lg border border-[var(--card-border)] text-xs">
-          <button onclick="filterLog('ALL')" id="log-btn-ALL" class="px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">Todas</button>
-          <button onclick="filterLog('TEIDE')" id="log-btn-TEIDE" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">Montaña/Trail</button>
-          <button onclick="filterLog('FUERZA')" id="log-btn-FUERZA" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">Fuerza/Escalada</button>
-          <button onclick="filterLog('CALMA')" id="log-btn-CALMA" class="px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]">Calma</button>
         </div>
       </div>
 
@@ -464,22 +464,155 @@
               <th class="py-2 pr-3">Carga / Impacto</th>
             </tr>
           </thead>
-          <tbody id="logTableBody" class="divide-y divide-[var(--card-border)] font-mono"></tbody>
+          <tbody class="divide-y divide-[var(--card-border)] font-mono">
+            
+        <tr>
+          <td class="py-2 pr-3">2026-12-23 16:02</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">17.4 rpm</td>
+          <td class="py-2 pr-3">93 / 101 ppm</td>
+          <td class="py-2 pr-3">Estrés: 90 → 87 (Δ -3)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-22 20:59</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">18.2 rpm</td>
+          <td class="py-2 pr-3">92 / 103 ppm</td>
+          <td class="py-2 pr-3">Estrés: 92 → 90 (Δ -2)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-22 20:30</td>
+          <td class="py-2 pr-3 font-sans font-semibold">💪 Fuerza</td>
+          <td class="py-2 pr-3 text-[var(--primary)]">DEPORTE</td>
+          <td class="py-2 pr-3">27.5 min</td>
+          <td class="py-2 pr-3">141 kcal</td>
+          <td class="py-2 pr-3">108 / 158 ppm</td>
+          <td class="py-2 pr-3">Load 18.4 · Aer 0.9</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-20 21:14</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">12.5 rpm</td>
+          <td class="py-2 pr-3">77 / 88 ppm</td>
+          <td class="py-2 pr-3">Estrés: 39 → 40 (Δ 1)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-20 19:31</td>
+          <td class="py-2 pr-3 font-sans font-semibold">💪 Fuerza</td>
+          <td class="py-2 pr-3 text-[var(--primary)]">DEPORTE</td>
+          <td class="py-2 pr-3">63.9 min</td>
+          <td class="py-2 pr-3">235 kcal</td>
+          <td class="py-2 pr-3">97 / 142 ppm</td>
+          <td class="py-2 pr-3">Load 4.9 · Aer 0.4</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-19 10:49</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🥾 Huétor de Santillán Senderismo</td>
+          <td class="py-2 pr-3 text-[var(--warning)]">TEIDE / MONTAÑA</td>
+          <td class="py-2 pr-3">53.8 min</td>
+          <td class="py-2 pr-3">4.16 km · +278 m</td>
+          <td class="py-2 pr-3">135 / 172 ppm</td>
+          <td class="py-2 pr-3">Load 50.5 · Aer 2.7</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-18 21:39</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">16.9 rpm</td>
+          <td class="py-2 pr-3">67 / 76 ppm</td>
+          <td class="py-2 pr-3">Estrés: 21 → 30 (Δ 9)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-17 21:44</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">15.3 rpm</td>
+          <td class="py-2 pr-3">61 / 72 ppm</td>
+          <td class="py-2 pr-3">Estrés: 15 → 27 (Δ 12)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-15 23:51</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">15.2 rpm</td>
+          <td class="py-2 pr-3">70 / 81 ppm</td>
+          <td class="py-2 pr-3">Estrés: 34 → 42 (Δ 8)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-15 09:41</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">10 min</td>
+          <td class="py-2 pr-3">15.7 rpm</td>
+          <td class="py-2 pr-3">72 / 86 ppm</td>
+          <td class="py-2 pr-3">Estrés: 16 → 41 (Δ 25)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-14 21:59</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">15.8 rpm</td>
+          <td class="py-2 pr-3">72 / 82 ppm</td>
+          <td class="py-2 pr-3">Estrés: 70 → 48 (Δ -22)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-13 22:09</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">15 min</td>
+          <td class="py-2 pr-3">15.0 rpm</td>
+          <td class="py-2 pr-3">77 / 87 ppm</td>
+          <td class="py-2 pr-3">Estrés: 22 → 44 (Δ 22)</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-12 09:58</td>
+          <td class="py-2 pr-3 font-sans font-semibold">💪 Huétor de Santillán Ciclismo de montaña</td>
+          <td class="py-2 pr-3 text-[var(--primary)]">DEPORTE</td>
+          <td class="py-2 pr-3">151.6 min</td>
+          <td class="py-2 pr-3">33.76 km · +812 m</td>
+          <td class="py-2 pr-3">141 / 202 ppm</td>
+          <td class="py-2 pr-3">Load 248.5 · Aer 3.9</td>
+        </tr>
+
+        <tr>
+          <td class="py-2 pr-3">2026-12-11 23:06</td>
+          <td class="py-2 pr-3 font-sans font-semibold">🧘‍♂️ Meditación</td>
+          <td class="py-2 pr-3 text-[var(--success)]">CALMA</td>
+          <td class="py-2 pr-3">10 min</td>
+          <td class="py-2 pr-3">13.8 rpm</td>
+          <td class="py-2 pr-3">82 / 92 ppm</td>
+          <td class="py-2 pr-3">Estrés: 70 → 82 (Δ 12)</td>
+        </tr>
+          </tbody>
         </table>
       </div>
     </div>
   </div>
 
   <script>
-    const sportSessions = [{"label":"12/12 Huétor d","duration":151.6,"load":248.5,"elev":812},{"label":"19/12 Huétor d","duration":53.8,"load":50.5,"elev":278},{"label":"20/12 Fuerza","duration":63.9,"load":4.9,"elev":0},{"label":"22/12 Fuerza","duration":27.5,"load":18.4,"elev":0}];
-    const meditations = [{"dt":"2026-12-23 16:02","short":"23/12 16:02","dur":15,"hr":93,"resp":17.4,"start":90,"end":87,"avg":86,"diff":-3,"evening":false},{"dt":"2026-12-22 20:59","short":"22/12 20:59","dur":15,"hr":92,"resp":18.2,"start":92,"end":90,"avg":86,"diff":-2,"evening":true},{"dt":"2026-12-20 21:14","short":"20/12 21:14","dur":15,"hr":77,"resp":12.5,"start":39,"end":40,"avg":55,"diff":1,"evening":true},{"dt":"2026-12-18 21:39","short":"18/12 21:39","dur":15,"hr":67,"resp":16.9,"start":21,"end":30,"avg":28,"diff":9,"evening":true},{"dt":"2026-12-17 21:44","short":"17/12 21:44","dur":15,"hr":61,"resp":15.3,"start":15,"end":27,"avg":22,"diff":12,"evening":true},{"dt":"2026-12-15 23:51","short":"15/12 23:51","dur":15,"hr":70,"resp":15.2,"start":34,"end":42,"avg":39,"diff":8,"evening":true},{"dt":"2026-12-15 09:41","short":"15/12 09:41","dur":10,"hr":72,"resp":15.7,"start":16,"end":41,"avg":44,"diff":25,"evening":false},{"dt":"2026-12-14 21:59","short":"14/12 21:59","dur":15,"hr":72,"resp":15.8,"start":70,"end":48,"avg":39,"diff":-22,"evening":true},{"dt":"2026-12-13 22:09","short":"13/12 22:09","dur":15,"hr":77,"resp":15,"start":22,"end":44,"avg":49,"diff":22,"evening":true},{"dt":"2026-12-11 23:06","short":"11/12 23:06","dur":10,"hr":82,"resp":13.8,"start":70,"end":82,"avg":78,"diff":12,"evening":true}];
-    const allActivities = [{"dt":"2026-12-23 16:02","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"17.4 rpm","hr":"93 / 101 ppm","load":"Estrés: 90 → 87 (Δ -3)"},{"dt":"2026-12-22 20:59","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"18.2 rpm","hr":"92 / 103 ppm","load":"Estrés: 92 → 90 (Δ -2)"},{"dt":"2026-12-22 20:30","icon":"💪","name":"Fuerza","cat":"FUERZA","group":"FUERZA","dur":"27.5 min","metric":"141 kcal","hr":"108 / 158 ppm","load":"Load 18.4 · Aer 0.9"},{"dt":"2026-12-20 21:14","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"12.5 rpm","hr":"77 / 88 ppm","load":"Estrés: 39 → 40 (Δ +1)"},{"dt":"2026-12-20 19:31","icon":"💪","name":"Fuerza","cat":"FUERZA","group":"FUERZA","dur":"63.9 min","metric":"235 kcal","hr":"97 / 142 ppm","load":"Load 4.9 · Aer 0.4"},{"dt":"2026-12-19 10:49","icon":"🥾","name":"Huétor de Santillán Senderismo","cat":"TEIDE / MONTAÑA","group":"TEIDE","dur":"53.8 min","metric":"4.16 km · +278 m","hr":"135 / 172 ppm","load":"Load 50.5 · Aer 2.7"},{"dt":"2026-12-18 21:39","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"16.9 rpm","hr":"67 / 76 ppm","load":"Estrés: 21 → 30 (Δ +9)"},{"dt":"2026-12-17 21:44","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"15.3 rpm","hr":"61 / 72 ppm","load":"Estrés: 15 → 27 (Δ +12)"},{"dt":"2026-12-15 23:51","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"15.2 rpm","hr":"70 / 81 ppm","load":"Estrés: 34 → 42 (Δ +8)"},{"dt":"2026-12-15 09:41","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"10 min","metric":"15.7 rpm","hr":"72 / 86 ppm","load":"Estrés: 16 → 41 (Δ +25)"},{"dt":"2026-12-14 21:59","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"15.8 rpm","hr":"72 / 82 ppm","load":"Estrés: 70 → 48 (Δ -22)"},{"dt":"2026-12-13 22:09","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"15 min","metric":"15.0 rpm","hr":"77 / 87 ppm","load":"Estrés: 22 → 44 (Δ +22)"},{"dt":"2026-12-12 09:58","icon":"💪","name":"Huétor de Santillán Ciclismo de montaña","cat":"FUERZA","group":"FUERZA","dur":"151.6 min","metric":"33.76 km · +812 m","hr":"141 / 202 ppm","load":"Load 248.5 · Aer 3.9"},{"dt":"2026-12-11 23:06","icon":"🧘‍♂️","name":"Meditación","cat":"CALMA","group":"CALMA","dur":"10 min","metric":"13.8 rpm","hr":"82 / 92 ppm","load":"Estrés: 70 → 82 (Δ +12)"}];
-
     const tabs = ['overview', 'teide', 'calm', 'log'];
-    let teideMode = 'load';
-    let medFilter = 'all';
-    let logFilter = 'ALL';
-
     function switchTab(active) {
       tabs.forEach((t) => {
         const panel = document.getElementById('panel-' + t);
@@ -493,148 +626,12 @@
         }
       });
       if (active === 'teide') drawTeideChart();
-      if (active === 'calm') { renderMeditations(); drawCalmChart(); }
-      if (active === 'log') renderLogTable();
     }
 
-    function setTeideMode(mode) {
-      teideMode = mode;
-      document.getElementById('teide-btn-load').className = mode === 'load'
-        ? 'px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]'
-        : 'px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]';
-      document.getElementById('teide-btn-elev').className = mode === 'elev'
-        ? 'px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]'
-        : 'px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]';
-      document.getElementById('teideChartTitle').textContent = mode === 'load'
-        ? 'Duración (min) y Training Load por Sesión Deportiva (Últimos 14 días)'
-        : 'Desnivel Positivo Acumulado (m) por Sesión Deportiva (+' + sportSessions.reduce((a, s) => a + s.elev, 0) + ' m en 14 días)';
-      document.getElementById('teideChartLegend').textContent = mode === 'load'
-        ? 'Azul: Duración (min) · Verde: Training Load'
-        : 'Ámbar: Desnivel Positivo (m)';
-      drawTeideChart();
-    }
+    const sessions = [{"label":"12/12 Huétor de ","duration":151.6,"load":248.5},{"label":"19/12 Huétor de ","duration":53.8,"load":50.5},{"label":"20/12 Fuerza","duration":63.9,"load":4.9},{"label":"22/12 Fuerza","duration":27.5,"load":18.4}];
 
     function drawTeideChart() {
       const canvas = document.getElementById('teideChart');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      const dpr = window.devicePixelRatio || 1;
-      const rect = canvas.getBoundingClientRect();
-      if (rect.width === 0) return;
-
-      canvas.width = rect.width * dpr;
-      canvas.height = 210 * dpr;
-      ctx.scale(dpr, dpr);
-
-      const style = getComputedStyle(document.documentElement);
-      const fg = style.getPropertyValue('--foreground').trim() || '#e5e7eb';
-      const muted = style.getPropertyValue('--muted-foreground').trim() || '#9ca3af';
-      const primary = style.getPropertyValue('--primary').trim() || '#3b82f6';
-      const success = style.getPropertyValue('--success').trim() || '#22c55e';
-      const warning = style.getPropertyValue('--warning').trim() || '#f59e0b';
-      const border = style.getPropertyValue('--card-border').trim() || 'rgba(128,128,128,0.2)';
-
-      ctx.clearRect(0, 0, rect.width, 210);
-
-      const padLeft = 40, padRight = 16, padTop = 20, padBottom = 40;
-      const chartW = rect.width - padLeft - padRight;
-      const chartH = 210 - padTop - padBottom;
-      const maxVal = teideMode === 'load'
-        ? Math.max(130, ...sportSessions.map((s) => Math.max(s.duration, s.load)))
-        : Math.max(320, ...sportSessions.map((s) => s.elev));
-      const ticks = teideMode === 'load' ? [0, 30, 60, 90, 120] : [0, 80, 160, 240, 320];
-
-      ctx.strokeStyle = border;
-      ctx.lineWidth = 1;
-      ticks.forEach((val) => {
-        const y = padTop + chartH - (val / maxVal) * chartH;
-        ctx.beginPath();
-        ctx.moveTo(padLeft, y);
-        ctx.lineTo(padLeft + chartW, y);
-        ctx.stroke();
-        ctx.fillStyle = muted;
-        ctx.font = '11px monospace';
-        ctx.textAlign = 'right';
-        ctx.fillText(String(val), padLeft - 6, y + 4);
-      });
-
-      const slotW = chartW / Math.max(1, sportSessions.length);
-      const barW = teideMode === 'load' ? Math.min(20, slotW * 0.34) : Math.min(34, slotW * 0.56);
-
-      sportSessions.forEach((s, idx) => {
-        const centerX = padLeft + idx * slotW + slotW / 2;
-        if (teideMode === 'load') {
-          const durH = (s.duration / maxVal) * chartH;
-          ctx.fillStyle = primary;
-          ctx.fillRect(centerX - barW - 2, padTop + chartH - durH, barW, durH);
-
-          const loadH = (s.load / maxVal) * chartH;
-          ctx.fillStyle = success;
-          ctx.fillRect(centerX + 2, padTop + chartH - loadH, barW, loadH);
-        } else {
-          const elevH = (s.elev / maxVal) * chartH;
-          ctx.fillStyle = warning;
-          ctx.fillRect(centerX - barW / 2, padTop + chartH - elevH, barW, elevH);
-          if (s.elev > 0) {
-            ctx.fillStyle = fg;
-            ctx.font = '10px monospace';
-            ctx.textAlign = 'center';
-            ctx.fillText('+' + s.elev, centerX, padTop + chartH - elevH - 5);
-          }
-        }
-
-        ctx.fillStyle = fg;
-        ctx.font = '10px sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText(s.label, centerX, padTop + chartH + 18);
-      });
-    }
-
-    function filterMeditations(filter) {
-      medFilter = filter;
-      ['all', 'effective', 'evening'].forEach((f) => {
-        const btn = document.getElementById('med-btn-' + f);
-        btn.className = f === filter
-          ? 'px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]'
-          : 'px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]';
-      });
-      renderMeditations();
-      drawCalmChart();
-    }
-
-    function getFilteredMeditations() {
-      if (medFilter === 'effective') return meditations.filter((m) => m.diff <= 0);
-      if (medFilter === 'evening') return meditations.filter((m) => m.evening);
-      return meditations;
-    }
-
-    function renderMeditations() {
-      const grid = document.getElementById('medCardsGrid');
-      const items = getFilteredMeditations();
-      grid.innerHTML = items.map((m) => {
-        const ok = m.diff <= 0;
-        const borderCls = ok ? 'border-2 border-[var(--success)]' : 'border border-[var(--error)]';
-        const diffColor = ok ? 'text-[var(--success)]' : 'text-[var(--error)]';
-        const diffText = m.diff > 0 ? '+' + m.diff : String(m.diff);
-        return `
-          <div class="p-3 rounded-lg bg-[var(--background)] ${borderCls} space-y-1.5">
-            <div class="flex justify-between items-center font-semibold">
-              <span>${m.short}</span>
-              <span class="font-mono ${diffColor}">Δ ${diffText}</span>
-            </div>
-            <div class="font-mono text-xs text-[var(--muted-foreground)]">
-              ${m.dur} min · ${m.hr} ppm · ${m.resp.toFixed(1)} rpm
-            </div>
-            <div class="text-xs">
-              Estrés: <strong>${m.start} → ${m.end}</strong> (Media ${m.avg})
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function drawCalmChart() {
-      const canvas = document.getElementById('calmChart');
       if (!canvas) return;
       const ctx = canvas.getContext('2d');
       const dpr = window.devicePixelRatio || 1;
@@ -648,92 +645,53 @@
       const style = getComputedStyle(document.documentElement);
       const fg = style.getPropertyValue('--foreground').trim() || '#e5e7eb';
       const muted = style.getPropertyValue('--muted-foreground').trim() || '#9ca3af';
+      const primary = style.getPropertyValue('--primary').trim() || '#3b82f6';
       const success = style.getPropertyValue('--success').trim() || '#22c55e';
-      const warning = style.getPropertyValue('--warning').trim() || '#f59e0b';
-      const error = style.getPropertyValue('--error').trim() || '#ef4444';
       const border = style.getPropertyValue('--card-border').trim() || 'rgba(128,128,128,0.2)';
 
       ctx.clearRect(0, 0, rect.width, 190);
-      const items = [...getFilteredMeditations()].reverse();
-      if (!items.length) return;
 
-      const padLeft = 36, padRight = 16, padTop = 18, padBottom = 38;
+      const padLeft = 36, padRight = 16, padTop = 20, padBottom = 38;
       const chartW = rect.width - padLeft - padRight;
       const chartH = 190 - padTop - padBottom;
-      const maxVal = 100;
+      const maxVal = Math.max(130, ...sessions.map((s) => Math.max(s.duration, s.load)));
 
       ctx.strokeStyle = border;
       ctx.lineWidth = 1;
-      [0, 25, 50, 75, 100].forEach((val) => {
+      [0, 30, 60, 90, 120].forEach((val) => {
         const y = padTop + chartH - (val / maxVal) * chartH;
         ctx.beginPath();
         ctx.moveTo(padLeft, y);
         ctx.lineTo(padLeft + chartW, y);
         ctx.stroke();
         ctx.fillStyle = muted;
-        ctx.font = '11px monospace';
+        ctx.font = '10px monospace';
         ctx.textAlign = 'right';
-        ctx.fillText(String(val), padLeft - 6, y + 4);
+        ctx.fillText(String(val), padLeft - 6, y + 3);
       });
 
-      const slotW = chartW / items.length;
-      const barW = Math.min(18, slotW * 0.32);
+      const slotW = chartW / Math.max(1, sessions.length);
+      const barW = Math.min(22, slotW * 0.34);
 
-      items.forEach((m, idx) => {
+      sessions.forEach((s, idx) => {
         const centerX = padLeft + idx * slotW + slotW / 2;
-        const startH = (m.start / maxVal) * chartH;
-        ctx.fillStyle = warning;
-        ctx.fillRect(centerX - barW - 2, padTop + chartH - startH, barW, startH);
+        const durH = (s.duration / maxVal) * chartH;
+        ctx.fillStyle = primary;
+        ctx.fillRect(centerX - barW - 2, padTop + chartH - durH, barW, durH);
 
-        const endH = (m.end / maxVal) * chartH;
-        ctx.fillStyle = m.diff <= 0 ? success : error;
-        ctx.fillRect(centerX + 2, padTop + chartH - endH, barW, endH);
+        const loadH = (s.load / maxVal) * chartH;
+        ctx.fillStyle = success;
+        ctx.fillRect(centerX + 2, padTop + chartH - loadH, barW, loadH);
 
         ctx.fillStyle = fg;
         ctx.font = '10px sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillText(m.short.split(' ')[0], centerX, padTop + chartH + 16);
+        ctx.fillText(s.label, centerX, padTop + chartH + 18);
       });
     }
 
-    function filterLog(group) {
-      logFilter = group;
-      ['ALL', 'TEIDE', 'FUERZA', 'CALMA'].forEach((g) => {
-        const btn = document.getElementById('log-btn-' + g);
-        btn.className = g === group
-          ? 'px-2.5 py-1 rounded font-medium bg-[var(--primary)] text-[var(--primary-foreground)]'
-          : 'px-2.5 py-1 rounded font-medium text-[var(--muted-foreground)]';
-      });
-      renderLogTable();
-    }
-
-    function renderLogTable() {
-      const tbody = document.getElementById('logTableBody');
-      const rows = logFilter === 'ALL' ? allActivities : allActivities.filter((a) => a.group === logFilter);
-      tbody.innerHTML = rows.map((a) => {
-        const catColor = a.group === 'CALMA'
-          ? 'text-[var(--success)]'
-          : a.group === 'TEIDE'
-            ? 'text-[var(--warning)]'
-            : 'text-[var(--primary)]';
-        return `
-          <tr>
-            <td class="py-2 pr-3 whitespace-nowrap">${a.dt}</td>
-            <td class="py-2 pr-3 font-sans font-semibold">${a.icon} ${a.name}</td>
-            <td class="py-2 pr-3 ${catColor}">${a.cat}</td>
-            <td class="py-2 pr-3 whitespace-nowrap">${a.dur}</td>
-            <td class="py-2 pr-3 whitespace-nowrap">${a.metric}</td>
-            <td class="py-2 pr-3 whitespace-nowrap">${a.hr}</td>
-            <td class="py-2 pr-3 whitespace-nowrap">${a.load}</td>
-          </tr>
-        `;
-      }).join('');
-    }
-
-    renderMeditations();
-    renderLogTable();
-    window.addEventListener('resize', () => { drawTeideChart(); drawCalmChart(); });
-    window.addEventListener('themechange', () => { drawTeideChart(); drawCalmChart(); });
+    window.addEventListener('resize', drawTeideChart);
+    window.addEventListener('themechange', drawTeideChart);
   </script>
 </body>
 </html>
