@@ -66,14 +66,14 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
       <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
         <span>Body Battery (Hoy)</span>
-        <span class="font-mono text-[var(--success)] font-semibold">+78 recarga</span>
+        <span class="font-mono text-[var(--success)] font-semibold">+0 recarga</span>
       </div>
       <div class="flex items-baseline gap-2">
-        <span class="text-2xl font-bold font-mono tabular-nums">45</span>
-        <span class="text-xs text-[var(--muted-foreground)]">/ 100 (Máx: 99)</span>
+        <span class="text-2xl font-bold font-mono tabular-nums">—</span>
+        <span class="text-xs text-[var(--muted-foreground)]">/ 100 (Máx: —)</span>
       </div>
       <div class="w-full h-1.5 bg-[var(--background)] rounded-full overflow-hidden">
-        <div class="h-full bg-[var(--success)] rounded-full" style="width: 45%"></div>
+        <div class="h-full bg-[var(--success)] rounded-full" style="width: 60%"></div>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
         Ayer: máx 73 → mín 5
@@ -83,17 +83,17 @@
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
       <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
         <span>Sueño / Descanso</span>
-        <span class="font-mono text-[var(--success)] font-semibold">Score: 92</span>
+        <span class="font-mono text-[var(--success)] font-semibold">Descanso BB</span>
       </div>
       <div class="flex items-baseline gap-2">
-        <span class="text-2xl font-bold font-mono tabular-nums">8h 40m</span>
+        <span class="text-2xl font-bold font-mono tabular-nums">Sync pend.</span>
         <span class="text-xs text-[var(--muted-foreground)]">Ayer: 7h 16m</span>
       </div>
       <div class="flex gap-1 text-xs text-[var(--muted-foreground)] font-mono">
-        <span>Prof: 1h 37m</span> · <span>REM: 1h 41m</span>
+        <span>25/11 Score: 80</span> · <span>Prof: 77m</span>
       </div>
       <p class="text-xs text-[var(--success)]">
-        🟢 Meta > 75 superada
+        🟢 +0 pts BB (0m calma)
       </p>
     </div>
 
@@ -104,13 +104,13 @@
       </div>
       <div class="flex items-baseline gap-2">
         <span class="text-2xl font-bold font-mono tabular-nums">69 ms</span>
-        <span class="text-xs text-[var(--muted-foreground)]">52 ppm RHR</span>
+        <span class="text-xs text-[var(--muted-foreground)]">— ppm RHR</span>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
         VFC 25/11: 60 ms · Media 7d: 68 ms
       </p>
       <p class="text-xs text-[var(--warning)]">
-        RHR hoy: 52 ppm (-5 vs ayer)
+        Termómetro autonómico
       </p>
     </div>
 
@@ -124,7 +124,7 @@
         <span class="text-xs text-[var(--muted-foreground)]">ayer (9d / 14d)</span>
       </div>
       <p class="text-xs text-[var(--muted-foreground)]">
-        Última: 40 → 39 (Δ -1) · Hoy: 27
+        Última: 40 → 39 (Δ -1) · Hoy: —
       </p>
       <p class="text-xs text-[var(--success)]">
         Meta: 5–7 días/semana (10–15m)
@@ -162,7 +162,7 @@
           </p>
         </div>
         <span class="px-2.5 py-1 text-xs font-semibold rounded-full bg-[var(--background)] border border-[var(--card-border)]">
-          Estado Hoy: 🟢 Óptimo para Montaña / Zona 2 o Fuerza
+          Estado Hoy: 🟡 Recuperación Activa, Zona 1–2 y Calma
         </span>
       </div>
 
@@ -183,13 +183,13 @@
         <div class="bg-[var(--background)] border border-[var(--card-border)] rounded-lg p-3.5 space-y-2">
           <div class="font-semibold text-sm flex items-center justify-between">
             <span>2. Respuesta Nocturna (2026-12-26)</span>
-            <span class="font-mono text-xs text-[var(--success)]">BB 45/100</span>
+            <span class="font-mono text-xs text-[var(--success)]">BB —/100</span>
           </div>
           <p class="text-[var(--muted-foreground)]">
-            Has dormido <strong>8h 40m</strong> (Score: <strong>92/100</strong>), con <strong>1h 37m</strong> de sueño profundo y <strong>1h 41m</strong> REM.
+            Tu Body Battery ha recuperado <strong>+0 puntos</strong> esta noche (de 5 a <strong>—</strong>, actual <strong>—</strong>) con <strong>0 min</strong> en estado fisiológico de descanso y estrés matutino muy bajo (<strong>—/100</strong>).
           </p>
           <p class="text-[var(--muted-foreground)]">
-            Tu <strong>FC en reposo hoy marca 52 ppm</strong> (ayer 57 ppm) y tu <strong>VFC</strong> se sitúa en <strong>69 ms</strong> (media semanal: 68 ms · <strong>BALANCED</strong>).
+            Tu <strong>FC en reposo hoy marca — ppm</strong> (ayer 57 ppm) y tu <strong>VFC</strong> se sitúa en <strong>69 ms</strong> (media semanal: 68 ms · <strong>BALANCED</strong>).
           </p>
         </div>
 
@@ -200,7 +200,7 @@
           </div>
           <ul class="space-y-1.5 text-[var(--muted-foreground)] list-disc pl-4">
             <li>
-              <strong>Objetivo Teide (7 Mar):</strong> Con tu nivel alto de energía hoy, es un día excelente para sumar desnivel en Zona 2 (105–135 ppm) o realizar sesión de Fuerza/Escalada.
+              <strong>Objetivo Teide (7 Mar):</strong> Tras la subida intensa de ayer (+284 m a 153 ppm) y con RHR en — ppm, prioriza hoy caminata suave en Zona 1–2 o movilidad sin picos anaeróbicos.
             </li>
             <li>
               <strong>Objetivo Calma:</strong> Reserva <strong>10–15 minutos entre las 20:00 y las 22:00</strong> tras una pequeña descarga física para repetir la bajada de estrés de anoche (Δ -43).
@@ -287,14 +287,14 @@
           <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-2">
             <div class="flex items-center justify-between font-semibold">
               <span>Hoy (2026-12-26)</span>
-              <span class="text-[var(--success)] font-mono">Score 92</span>
+              <span class="text-[var(--success)] font-mono">BB +0 pts</span>
             </div>
             <div class="space-y-1 font-mono text-xs">
-              <div class="flex justify-between"><span>Sueño / Calma:</span><strong class="text-[var(--success)]">8h 40m</strong></div>
-              <div class="flex justify-between"><span>Body Battery:</span><strong class="text-[var(--success)]">45 (Máx 99)</strong></div>
-              <div class="flex justify-between"><span>Recarga BB:</span><span class="text-[var(--success)]">+78 pts</span></div>
-              <div class="flex justify-between"><span>FC Reposo:</span><span class="text-[var(--warning)]">52 ppm</span></div>
-              <div class="flex justify-between"><span>Estrés Mañana:</span><span class="text-[var(--success)]">27 / 100</span></div>
+              <div class="flex justify-between"><span>Sueño / Calma:</span><strong class="text-[var(--success)]">Sync pend.</strong></div>
+              <div class="flex justify-between"><span>Body Battery:</span><strong class="text-[var(--success)]">— (Máx —)</strong></div>
+              <div class="flex justify-between"><span>Recarga BB:</span><span class="text-[var(--success)]">+0 pts</span></div>
+              <div class="flex justify-between"><span>FC Reposo:</span><span class="text-[var(--warning)]">— ppm</span></div>
+              <div class="flex justify-between"><span>Estrés Mañana:</span><span class="text-[var(--success)]">— / 100</span></div>
               <div class="flex justify-between"><span>VFC (Media 7d):</span><span>69 ms</span></div>
             </div>
           </div>
